@@ -1,6 +1,7 @@
-Serveur Debian Ovh, no UI
+Serveur Debian 9 (Stretch) (en version 64 bits), Ovh, no UI
 
-    apache, mysql, phpmyadmin, php7
-    sendmail, ssmtpt
+apache, mysql, phpmyadmin, php7
+
+sendmail, ssmtpt
 
 
