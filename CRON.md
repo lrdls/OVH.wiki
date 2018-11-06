@@ -11,3 +11,5 @@ choose nano
 `xxxxxxx /usr/bin/php /var/www/html/WEBETPUISSOUDAIN/devices/newsletter.php`
 
 save (Y) -> faux fichier temporaire c'est normal
+
+[_https://doc.ubuntu-fr.org/cron_](https://doc.ubuntu-fr.org/cron)
