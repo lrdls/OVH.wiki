@@ -4,7 +4,7 @@ choose nano
 
 - ( tous les 5 min )
 
-*/5 * * * * /usr/bin/php /var/www/html/WEBETPUISSOUDAIN/devices/newsletter.php`
+`*/5 * * * * /usr/bin/php /var/www/html/WEBETPUISSOUDAIN/devices/newsletter.php`
 
 - ( tous les mois )
 
