@@ -1,4 +1,5 @@
 **sudo apt-get install ssmtp**
+
 **sudo apt-get install mailutils**
 
 **sudo nano /etc/ssmtp/ssmtp.conf**
