@@ -35,3 +35,9 @@ mpack -s "Test" /home/pi/some_folder/somefile.ext destinataire@domain.com
 * https://doc.ubuntu-fr.org/ssmtp
 * https://forum.ubuntu-fr.org/viewtopic.php?id=1490201
 * https://gist.github.com/adamstac/7462202
+
+Max Limit (check php ini, max execution time 30 -> 
+
+ini_set('max_execution_time', 300); //300 seconds = 5 minutes // top of php script
+
+* https://support.google.com/a/answer/1366776
