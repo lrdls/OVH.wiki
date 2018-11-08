@@ -2,14 +2,18 @@
 
 choose nano 
 
-- ( tous les 5 min )
+- ( every 5 min )
 
 `*/5 * * * * /usr/bin/php /var/www/html/WEBETPUISSOUDAIN/devices/newsletter.php`
 
-- ( tous les mois )
+- ( every 2 h)
 
-`xxxxxxx /usr/bin/php /var/www/html/WEBETPUISSOUDAIN/devices/newsletter.php`
+`0 */2 * * * /usr/bin/php /var/www/html/WEBETPUISSOUDAIN/devices/newsletter.php`
 
-save (Y) -> faux fichier temporaire c'est normal
+save (Y) -> fichier temporaire c'est normal!!! -> puis
+
+**sudo service cron restart**
 
 [_https://doc.ubuntu-fr.org/cron_](https://doc.ubuntu-fr.org/cron)
+
+[https://www.rosehosting.com/blog/ubuntu-crontab/](https://www.rosehosting.com/blog/ubuntu-crontab/)
