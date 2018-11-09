@@ -10,6 +10,10 @@ choose nano
 
 `0 */2 * * * /usr/bin/php /var/www/html/WEBETPUISSOUDAIN/devices/newsletter.php`
 
+- ( every day at 1PM )
+
+`0 1 * * * /usr/bin/php /var/www/html/WEBETPUISSOUDAIN/devices/newsletter.php`
+
 save (Y) -> fichier temporaire c'est normal!!! -> puis
 
 **sudo service cron restart**
