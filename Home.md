@@ -16,4 +16,9 @@ sudo apt-get install php7.0-mysqli
 
 sudo service apache2 restart
 
+-------
+
+max upload, 200Mo
+
+max 20 files simultanés
 
